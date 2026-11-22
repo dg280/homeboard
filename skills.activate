@@ -1,6 +1,7 @@
 # skills.activate — skills core a activer dans homeboard.
 # Un nom par ligne (= dossier dans <core>/.claude/skills/).
 
-next-actions
 organize-projects
-satellite-pulse
+@base  # profil commun : .claude/skills.base (2026-11-16)
+ship-web
+webapp-testing  # tests Playwright des sites (anthropics/skills, 2026-11-22)
